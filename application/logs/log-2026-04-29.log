@@ -1,0 +1,1 @@
+ERROR - 2026-04-29 19:56:42 --> Severity: error --> Exception: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'api_key' in 'where clause' C:\xampp\htdocs\licsex\system\database\drivers\pdo\pdo_driver.php 206
